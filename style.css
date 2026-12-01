@@ -1,0 +1,15 @@
+:root { --bg:#120E2A; --grid:#231C4A; --aqua:#2DE2E6; --coral:#FF4F7B; --gold:#FFC94A; --text:#E9E4FF; --dim:#B9B2DD; }
+* { box-sizing: border-box; }
+body { margin:0; background: radial-gradient(circle at 50% 0%, #2A2260 0%, var(--bg) 60%); color:var(--text);
+  font: 17px/1.6 -apple-system, "SF Pro Text", "Segoe UI", Roboto, sans-serif; min-height:100vh; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display:flex; gap:18px; align-items:center; margin-bottom: 28px; }
+header img { width:84px; height:84px; border-radius:20px; box-shadow: 0 0 32px rgba(45,226,230,.35); }
+h1 { margin:0; font-size: 30px; letter-spacing: 1px; color: var(--gold); }
+h2 { margin: 34px 0 8px; font-size: 20px; color: var(--aqua); letter-spacing: .5px; }
+nav a { margin-right: 16px; color: var(--dim); text-decoration: none; font-weight: 600; }
+nav a:hover, a { color: var(--aqua); }
+p, li { color: var(--text); }
+.card { background: rgba(35,28,74,.75); border: 1px solid #3A2F78; border-radius: 16px; padding: 18px 20px; margin: 14px 0; }
+.small { color: var(--dim); font-size: 14px; }
+footer { margin-top: 48px; color: var(--dim); font-size: 14px; }
