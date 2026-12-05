@@ -13,3 +13,9 @@ p, li { color: var(--text); }
 .card { background: rgba(35,28,74,.75); border: 1px solid #3A2F78; border-radius: 16px; padding: 18px 20px; margin: 14px 0; }
 .small { color: var(--dim); font-size: 14px; }
 footer { margin-top: 48px; color: var(--dim); font-size: 14px; }
+.shots { display:flex; gap:14px; overflow-x:auto; padding: 6px 2px 14px; scroll-snap-type: x mandatory; }
+.shots img { width: 200px; flex: 0 0 auto; border-radius: 18px; border: 1px solid #3A2F78; scroll-snap-align: start; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+.features { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.features .card { margin: 0; }
+.features h3 { margin: 0 0 6px; font-size: 16px; color: var(--gold); letter-spacing: .5px; }
+.features p { margin: 0; font-size: 15px; }
